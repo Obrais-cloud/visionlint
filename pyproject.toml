@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "visionlint"
+version = "0.1.0"
+description = "Screenshot-based UI reviewer using Ollama vision models"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "requests>=2.31",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+dims = ["Pillow>=10.0"]
+
+[project.scripts]
+visionlint = "visionlint:main"
+
+[tool.setuptools]
+py-modules = ["visionlint"]
